@@ -18,7 +18,6 @@
 - [Module Breakdown](#-module-breakdown)
   - [C++ Backend — main.cpp](#c-backend--maincpp)
   - [React Frontend](#react-frontend)
-- [Screenshots](#-screenshots)
 - [Contributors](#-contributors)
 - [License](#-license)
 
